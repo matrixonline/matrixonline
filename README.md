@@ -25,7 +25,7 @@ All builds are published right here, on the [Releases](https://github.com/matrix
 | 🪟 **Windows** | Installer (`.exe`) | [Download `MatrixOn.exe`](https://github.com/matrixonline/matrixonline/releases/latest/download/MatrixOn.exe) |
 | 🤖 **Android** | APK (`.apk`) | [Download `MatrixOn.apk`](https://github.com/matrixonline/matrixonline/releases/latest/download/MatrixOn.apk) |
 | 🐧 **Linux (Debian / Ubuntu)** | Package (`.deb`) | [Download `MatrixOn.deb`](https://github.com/matrixonline/matrixonline/releases/latest/download/MatrixOn.deb) |
-| 🐧 **Linux (Universal)** | AppImage (`.AppImage`) | [Download `MatrixOn.AppImage`](https://github.com/matrixonline/matrixonline/releases/latest/download/MatrixOn.AppImage) |
+| 🐧 **Linux (Universal)** | Binary (`.run`) | [Download `MatrixOn.run`](https://github.com/matrixonline/matrixonline/releases/latest/download/MatrixOn.run) |
 
 > macOS and iOS clients are on the roadmap — follow releases to know when they land.
 
@@ -33,7 +33,7 @@ All builds are published right here, on the [Releases](https://github.com/matrix
 
 | Distribution | Command / method |
 |--------------|------------------|
-| Any distro | `chmod +x MatrixOn.AppImage && ./MatrixOn.AppImage` |
+| Any distro | `chmod +x MatrixOn.run && ./MatrixOn.run` |
 | Debian / Ubuntu | `sudo apt install ./MatrixOn.deb` |
 
 ---
